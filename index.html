@@ -1,184 +1,116 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BreckzTv | Burhan Einsnull</title>
-
-<style>
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: radial-gradient(circle at top, #1a1a1a, #000);
-    color: white;
-    text-align: center;
-    overflow-x: hidden;
-}
-
-/* HEADER */
-header {
-    padding: 70px 20px 30px;
-    animation: fadeDown 1s ease-out;
-}
-
-h1 {
-    font-size: 48px;
-    margin-bottom: 10px;
-    text-shadow: 0 0 20px #ff0055;
-}
-
-p {
-    color: #bbb;
-    font-size: 18px;
-}
-
-/* CONTAINER */
-.container {
-    max-width: 650px;
-    margin: auto;
-    padding: 20px;
-}
-
-/* SECTIONS */
-.section {
-    margin-top: 30px;
-    padding: 25px;
-    background: rgba(255,255,255,0.05);
-    border-radius: 18px;
-    backdrop-filter: blur(10px);
-    box-shadow: 0 0 20px rgba(255,0,85,0.15);
-    animation: fadeUp 1s ease-out;
-}
-
-/* BUTTONS */
-.button {
-    display: block;
-    margin: 14px 0;
-    padding: 15px;
-    color: white;
-    text-decoration: none;
-    border-radius: 14px;
-    font-weight: bold;
-    letter-spacing: 0.5px;
-    background: linear-gradient(90deg, #ff0055, #ff3d7f);
-    box-shadow: 0 0 10px rgba(255,0,85,0.4);
-    transition: all 0.3s ease;
-    position: relative;
-    overflow: hidden;
-}
-
-/* Discord Button */
-.discord{
-    background: linear-gradient(90deg, #5865F2, #7289DA);
-    box-shadow: 0 0 10px rgba(88,101,242,.5);
-}
-
-.discord:hover{
-    box-shadow: 0 0 25px rgba(88,101,242,.9);
-}
-
-/* GLOW EFFECT */
-.button::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: -100%;
-    width: 100%;
-    height: 100%;
-    background: linear-gradient(120deg, transparent, rgba(255,255,255,0.4), transparent);
-    transition: 0.5s;
-}
-
-.button:hover::before {
-    left: 100%;
-}
-
-/* HOVER ANIMATION */
-.button:hover {
-    transform: scale(1.07);
-    box-shadow: 0 0 25px rgba(255,0,85,0.8);
-}
-
-/* FLOAT ANIMATION */
-@keyframes fadeUp {
-    from {opacity: 0; transform: translateY(30px);}
-    to {opacity: 1; transform: translateY(0);}
-}
-
-@keyframes fadeDown {
-    from {opacity: 0; transform: translateY(-30px);}
-    to {opacity: 1; transform: translateY(0);}
-}
-
-/* BACKGROUND FLOAT GLOW ORBS */
-.orb {
-    position: absolute;
-    width: 200px;
-    height: 200px;
-    background: rgba(255,0,85,0.2);
-    filter: blur(80px);
-    border-radius: 50%;
-    animation: float 6s infinite ease-in-out;
-}
-
-.orb:nth-child(1) { top: 10%; left: 10%; }
-.orb:nth-child(2) { bottom: 10%; right: 10%; background: rgba(0,200,255,0.15); }
-
-@keyframes float {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(20px); }
-}
-
-/* FOOTER */
-footer {
-    margin-top: 40px;
-    font-size: 12px;
-    color: #666;
-    padding-bottom: 20px;
-}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BreckzWeb</title>
+    <meta name="description" content="Willkommen auf BreckzWeb. Entdecke meine Spiele, Galerie und mehr.">
+    <link rel="stylesheet" href="gaming-style.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <style>
+        a {
+            text-decoration: none;
+            color: #ffffff;
+            font-size: 1.5em;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+        a:hover {
+            color: #007BFF;
+        }
+    </style>
 </head>
-
 <body>
-
-<!-- GLOW BACKGROUND ORBS -->
-<div class="orb"></div>
-<div class="orb"></div>
-
-<header>
-    <h1>🔥 BreckzTv</h1>
-    <p>Gaming • Vlogs • Music</p>
-</header>
-
-<div class="container">
-
-    <div class="section">
-        <h2>🎤 Musik – Burhan Einsnull</h2>
-        <a class="button" href="https://instagram.com/breckztv" target="_blank">Instagram Musik</a>
-        <a class="button" href="https://www.youtube.com/@burhaneinsnull" target="_blank">YouTube Music</a>
-        <a class="button" href="https://open.spotify.com/intl-de/artist/3eEcuAtB63P7e7k5vS189v?si=Zyv9pop4SDmXbqGBD6LUog" target="_blank">Spotify</a>
-        <a class="button" href="https://www.amazon.de/music/player/artists/B0DJ4SGVGC/burhan-einsnull" target="_blank">Amazon Music</a>
+    <header>
+        <div class="container">
+            <h1>BreckzWeb</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="galerie.html">Galerie</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                    <li><a href="games.html">Games</a></li>
+                    <li><a href="impressum.html">Impressum</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <div class="social-icons">
+        <a href="https://www.instagram.com/breckztv/"><img src="instagram.png" alt="Instagram"></a>
+        <a href="https://www.youtube.com/channel/UCcWAh6ZCS0S7OKn42USLq7Q"><img src="youtube.png" alt="YouTube"></a>
+        <a href="https://www.tiktok.com/@breckztv?"><img src="tiktok.png" alt="TikTok"></a>
+        <a href="https://www.twitch.tv/breckztv"><img src="twitch.png" alt="Twitch"></a>
+        <a href="https://open.spotify.com/intl-de/artist/3eEcuAtB63P7e7k5vS189v"><img src="spotify.png" alt="Spotify"></a>
     </div>
-
-    <div class="section">
-        <h2>🎮 BreckzTv Socials</h2>
-        <a class="button" href="https://instagram.com/breckztv" target="_blank">Instagram</a>
-        <a class="button" href="https://www.tiktok.com/@breckztv" target="_blank">TikTok</a>
-        <a class="button" href="https://youtube.com/@breckztv" target="_blank">YouTube</a>
-        <a class="button" href="https://twitch.tv/breckztv" target="_blank">Twitch</a>
-        <a class="button discord" href="https://discord.gg/8hTzsKSEBQ" target="_blank">💬 Discord Server</a>
-    </div>
-
-    <div class="section">
-        <h2>📩 Kontakt</h2>
-        <a class="button" href="mailto:burhandakdevir@googlemail.com">Business Mail</a>
-    </div>
-
-</div>
-
-<footer>
-    © 2026 BreckzTv / Burhan Einsnull
-</footer>
-
+    
+    <!-- Anzeige oben -->
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-4053846668307985"
+         data-ad-slot="8909444896"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>
+         (adsbygoogle = window.adsbygoogle || []).push({});
+    </script>
+    
+    <main>
+        <section class="content">
+            <h2>Meine Spiele</h2>
+            <p>Hier sind einige meiner Lieblingsspiele:</p>
+                <p>Call of Duty Black Ops 6</p>
+                <p>Counter Strike 2</p>
+                <p>Brawhallah</p>
+                <p>Minecraft</p>
+                <p>Albion Online</p>
+        
+            <img src="logo.webp" alt="BreckzTv" width="300" height="300">
+            <br>
+            <section>
+                <p>Hier geht es zu meinem Shop:</p>
+                <a href="https://breckztv-shop.myspreadshop.de/" target="_blank" rel="noopener noreferrer">
+                    <i class="fas fa-shopping-cart"></i> BreckzTvShop
+                </a>
+            </section>
+            <br>
+            <section>
+                <p>Hier geht es zu meinem Shop:</p>
+                <a href="https://b-shop.myspreadshop.de/" target="_blank" rel="noopener noreferrer">
+                    <i class="fas fa-shopping-cart"></i> Biggest Shop
+                </a>
+            </section>
+            <br>
+            <section>
+                <p>
+                    Hier könnt ihr mir Geschenke machen.
+                </p>
+                <a href="https://www.amazon.de/hz/wishlist/ls/6FA6V69BZ4IA?ref_=wl_share" target="_blank" rel="noopener noreferrer">
+                    <i class="fas fa-shopping-cart"></i> Meine wishlist 
+                </a>
+            </section>
+            
+            <br>
+            <div class="discord-server">
+                <h3>Discord</h3>
+                <p>Tretet jetzt meinem Discord Server bei:</p>
+                <a class="join-button" href="https://discord.gg/ujYKbt6CQH">Zum Discord Server</a>
+                <a class="donation-button" href="https://www.paypal.com/paypalme/BurhanDakdevir">Spenden</a>
+            </div>
+        </section>
+        
+        <!-- Anzeige unten -->
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-4053846668307985"
+             data-ad-slot="8909444896"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>
+             (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+    </main>
 </body>
 </html>
